@@ -114,11 +114,11 @@ export function Hero() {
             <div className="relative w-full aspect-square max-w-lg mx-auto">
               <div className="absolute inset-0 bg-gradient-to-tr from-primary/20 via-accent/20 to-primary/20 rounded-3xl blur-2xl" />
               <div className="relative bg-gradient-to-br from-secondary to-background rounded-3xl p-8 shadow-2xl border border-border">
-                <div className="w-full h-full bg-muted rounded-2xl flex items-center justify-center">
-                  <span className="text-muted-foreground">
-                    Professional Portrait
-                  </span>
-                </div>
+                <img
+                  src="/portrait.jpg"
+                  alt="Meji preparing coffee"
+                  className="w-full h-full rounded-2xl object-cover"
+                />
               </div>
             </div>
           </motion.div>
